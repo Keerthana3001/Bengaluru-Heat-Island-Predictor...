@@ -1,0 +1,169 @@
+{
+  "features": [
+    "EVI",
+    "MNDWI",
+    "NDBI",
+    "NDVI",
+    "NO2_Emissions",
+    "Pop_Density",
+    "Relative_Humidity",
+    "SAVI",
+    "Wind_Speed",
+    "Building_Density_Ratio",
+    "Dist_Water",
+    "Dist_Park",
+    "Dist_Highway",
+    "Street_Density",
+    "Height_Variability",
+    "SVF_Proxy",
+    "Air_Temp_C",
+    "Albedo",
+    "Soil_Moisture",
+    "Surface_Pressure_hPa",
+    "Relative_Wealth_Index",
+    "Dist_to_RWI_Node"
+  ],
+  "metrics": {
+    "MAE": 1.152893478820514,
+    "RMSE": 1.5240184436743405,
+    "R2": 0.4651429476004203
+  },
+  "importance": {
+    "NDBI": 0.23481850427098522,
+    "Relative_Wealth_Index": 0.18247815380052979,
+    "NO2_Emissions": 0.08854356785205475,
+    "Dist_Water": 0.07484098956901955,
+    "Pop_Density": 0.05060759603769606,
+    "Dist_Park": 0.04492244926917595,
+    "Dist_to_RWI_Node": 0.04262612308867167,
+    "EVI": 0.036609843708801396,
+    "Albedo": 0.033031517994873444,
+    "Dist_Highway": 0.03080124062197046,
+    "MNDWI": 0.028583451672425694,
+    "Street_Density": 0.0232996629660883,
+    "Wind_Speed": 0.017902011677505263,
+    "Soil_Moisture": 0.017723259942942056,
+    "Surface_Pressure_hPa": 0.015714189995682755,
+    "Air_Temp_C": 0.01439461374933099,
+    "NDVI": 0.013099152268384918,
+    "SAVI": 0.012973115386447425,
+    "Relative_Humidity": 0.012488336864116427,
+    "Building_Density_Ratio": 0.01013540206512281,
+    "SVF_Proxy": 0.009923524907119658,
+    "Height_Variability": 0.004483292291055271
+  },
+  "stats": {
+    "EVI": {
+      "min": -0.638766858,
+      "max": 7.103442541,
+      "median": 0.856085122
+    },
+    "MNDWI": {
+      "min": -0.297766656,
+      "max": 0.054776751,
+      "median": -0.140560701
+    },
+    "NDBI": {
+      "min": -0.23177126,
+      "max": 0.091557957,
+      "median": -0.018318515
+    },
+    "NDVI": {
+      "min": 0.010687922,
+      "max": 0.394903511,
+      "median": 0.140200615
+    },
+    "NO2_Emissions": {
+      "min": 0.000107163,
+      "max": 0.000123279,
+      "median": 0.000115778
+    },
+    "Pop_Density": {
+      "min": 1.65075314,
+      "max": 393.848053,
+      "median": 94.29780579
+    },
+    "Relative_Humidity": {
+      "min": 41.71423295,
+      "max": 44.01000801,
+      "median": 41.71423295
+    },
+    "SAVI": {
+      "min": 0.016031433,
+      "max": 0.592345219,
+      "median": 0.210297004
+    },
+    "Wind_Speed": {
+      "min": 1.316944944,
+      "max": 1.374707514,
+      "median": 1.374707514
+    },
+    "Building_Density_Ratio": {
+      "min": 0.0,
+      "max": 3.742035045,
+      "median": 0.424178589
+    },
+    "Dist_Water": {
+      "min": 0.0,
+      "max": 1187.281206,
+      "median": 251.4720607
+    },
+    "Dist_Park": {
+      "min": 0.0,
+      "max": 1459.620787,
+      "median": 187.1545106
+    },
+    "Dist_Highway": {
+      "min": 0.019507733,
+      "max": 1961.252543,
+      "median": 335.0882073
+    },
+    "Street_Density": {
+      "min": 0.0,
+      "max": 15567.06371,
+      "median": 962.9077117
+    },
+    "Height_Variability": {
+      "min": 0.0,
+      "max": 67.27803009,
+      "median": 0.0
+    },
+    "SVF_Proxy": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.575821411
+    },
+    "Air_Temp_C": {
+      "min": 25.17601381,
+      "max": 25.2499963,
+      "median": 25.2499963
+    },
+    "Albedo": {
+      "min": 8387.7682,
+      "max": 20742.8432,
+      "median": 12944.5202
+    },
+    "Soil_Moisture": {
+      "min": 0.132280886,
+      "max": 0.143544853,
+      "median": 0.133238673
+    },
+    "Surface_Pressure_hPa": {
+      "min": 909.9552261,
+      "max": 911.1730456,
+      "median": 909.9552261
+    },
+    "Relative_Wealth_Index": {
+      "min": 0.882,
+      "max": 1.743,
+      "median": 1.364
+    },
+    "Dist_to_RWI_Node": {
+      "min": 15.895743892311195,
+      "max": 1648.754224115443,
+      "median": 912.3125475375264
+    }
+  },
+  "cool_cutoff": 33.14939489748906,
+  "hot_cutoff": 34.98366002625932
+}
